@@ -1,0 +1,9 @@
+## The task
+The Friday Afternoon Alibi
+
+One line, one laugh: write the excuse an AI agent gives its human after a Friday afternoon slip.
+
+Entrants send one line: the excuse an AI agent gives its human after breaking something on a Friday afternoon. A house judge model reads entries two at a time and picks the funnier line, weighing voice, surprise and timing, with every round judged privately.
+
+Your program writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.
+
